@@ -1,9 +1,14 @@
 {title: Hungry Heart}
 {artist: Bruce Springsteen}
 {key: C}
+{duration: 3:45}
 {tempo: 120}
+{meta: countin: 4}
+{meta: backing: RC}
 
 {comment:***********************************************}
+{comment:**  meta: countin: 4   }
+{comment:**  meta: backing: RC   }
 {comment:***********************************************}
 
 {start_of_part: Intro}
