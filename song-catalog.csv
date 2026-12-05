@@ -171,7 +171,7 @@ Love Again,Dua Lipa,F#m,3:50,116,,,,,,,,DEF:D:DuaLipa:LoveAgain,,8,FULL,Pop,,fal
 Ordinary World,Duran Duran,Bm,4:35,140,8,RC,O54,B007,,Am,,DEF:D:DuranDuran:OrdinaryWorld,OrdnryWorld,4,FULL,New Wave,Pop Rock,false,ACOUSTIC
 Ordinary World,Duran Duran,Am,4:35,140,8,RC,O54,B007,,Am,,DEF:D:DuranDuran:OrdinaryWorld-am,OrdnryWorld,4,FULL,New Wave,Pop Rock,false,ACOUSTIC
 Ain't That Lonely Yet,Dwight Yoakam,F,3:10,107,,,,,,,,DEF:D:DwightYoakam:AintThatLonelyYet,,6,FULL,Country,,false,ACOUSTIC
-Fast As You,Dwight Yoakam,E,4:30,126,,,,,,,,DEF:D:DwightYoakam:FastAsYou,,7,FULL,Country Rock,,false,ELECTRIC
+Fast As You,Dwight Yoakam,E,4:30,126,8,RC,,,,,,DEF:D:DwightYoakam:FastAsYou,,7,FULL,Country Rock,,false,ELECTRIC
 Little Sister,Dwight Yoakam,E,3:00,144,4,BB,O14,,,,,DEF:D:DwightYoakam:LittleSister,LittleSister,7,FULL,Country Rock,,false,ELECTRIC
 Can't Get You Out Of My Head,ELO,C,4:00,85,,,,,,,,DEF:E:ELO:CantGetYouOutOfMyHead,,8,FULL,Dance Pop,,true,ELECTRIC
 Evil Woman,ELO,Am,4:40,120,,RC,,,,,,DEF:E:ELO:EvilWoman,,,,,,,ELECTRIC

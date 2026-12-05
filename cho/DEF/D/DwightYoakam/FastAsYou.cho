@@ -3,8 +3,12 @@
 {key: E}
 {duration: 4:30}
 {tempo: 126}
+{meta: countin: 8}
+{meta: backing: RC}
 
 {comment:***********************************************}
+{comment:**  meta: countin: 8   }
+{comment:**  meta: backing: RC   }
 {comment:***********************************************}
 
 {start_of_part: Intro}
