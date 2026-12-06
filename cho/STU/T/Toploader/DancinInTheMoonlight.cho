@@ -1,46 +1,59 @@
 {title: Dancin' In The Moonlight}
-{artist: King Harvest}
+{artist: Toploader}
 {key: Cm}
-{duration: 3:00}
-{tempo: 110}
+{duration: 3:30}
+{tempo: 119}
+{meta: countin: 4}
+{meta: backing: RC}
 
 {comment:***********************************************}
+{comment:**  meta: countin: 4   }
+{comment:**  meta: backing: RC   }
 {comment:***********************************************}
 
-{start_of_part: Intro}
-[Cm][Fm][Bb][Eb][Bb]
-[Cm][Fm][Bb][Gm]
-[G]
+{start_of_part: Intro (keys only)}
+. | [Fm9] . .      . | [Bb/D] . . . | 
+. | [Eb]  . [Bb/D] . | [Cm]   . . . | 
+
+. | [Fm9] . .      . | [Bb/D] . . . | 
+. | [Eb]  . [Bb/D] . | [Cm]   . . . | 
 {end_of_part}
 
 
 {start_of_verse: Verse 1}
-[Cm]  Oh we get it on[Fm]  most every night
-[Bb]  And when that old moon[Eb]  gets so big[Bb]    and brig[Cm]ht
-It's a superna[Fm]tural delight
-[Bb]  Everybody was dan[Eb]cin' in[Bb]    the mo[Cm]onlight
+[Cm]We [Cm/Bb]get it 
+on[Fm]  most every night [Bb] when the 
+[Eb]moon is [Bb/D]big and [Cm]bright
+It's a superna[Fm7]tural delight[Bb]
+Everybody's dan[Eb]cin' i[Bb/D]n
+the mo[Cm]onlight
 {end_of_verse}
 
-
-{start_of_part: Bridge}
-[Fm][Bb][Eb][Bb]
+{start_of_part: Instrumental}
+. | [Fm9] . .      . | [Bb/D] . . . | 
+. | [Eb]  . [Bb/D] . | 
 {end_of_part}
 
 
 {start_of_verse: Verse 2}
-[Cm]  Everybody here[Fm]  is outta sight
-[Bb]  They don't bark and [Eb]they don't bite[Bb]
-They keep[Cm]  things loose, they keep[Fm]  things light
-[Bb]  Everybody was dan[Eb]cin' in[Bb]    the mo[Cm]onlight
+[Cm]  Everybody here
+[Fm]  is outta sight [Bb]they don't b[Eb]ark and [Bb/D]they don't bite[Cm]
+They ke[Cm/Bb]ep  things loos[Fm]e, they keep things light
+[Bb]  Everybody was dan[Eb]cin' in[Bb/D] the mo[Cm]onlight [Cm/Bb]
 {end_of_verse}
 
 
 {start_of_chorus: Chorus}
 Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb]    and rig[Cm]ht
-It's such a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
+Everybody's fee[Eb]lin' warm[Bb/D] and brig[Cm]ht
+It's such [Cm/Bb]a fine[Fm]  and natural sight
+[Bb]  Everybody's dan[Eb]cin' i[Bb/D]n the mo[Cm]onlight [Cm/Bb]
 {end_of_chorus}
+
+{start_of_part: Instrumental}
+. | [Fm9] . .      . | [Bb/D] . . . | 
+. | [Eb]  . [Bb/D] . | 
+{end_of_part}
 
 
 {start_of_verse: Verse 3}

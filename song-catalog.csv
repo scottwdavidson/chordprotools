@@ -170,7 +170,7 @@ Levitating,Dua Lipa,Am,,,,,,,,,,DEF:D:DuaLipa:Levitating,,9,FULL,Pop,Disco,true,
 Love Again,Dua Lipa,F#m,3:50,116,,,,,,,,DEF:D:DuaLipa:LoveAgain,,8,FULL,Pop,,false,ACOUSTIC
 Ordinary World,Duran Duran,Bm,4:35,140,8,RC,O54,B007,,Am,,DEF:D:DuranDuran:OrdinaryWorld,OrdnryWorld,4,FULL,New Wave,Pop Rock,false,ACOUSTIC
 Ordinary World,Duran Duran,Am,4:35,140,8,RC,O54,B007,,Am,,DEF:D:DuranDuran:OrdinaryWorld-am,OrdnryWorld,4,FULL,New Wave,Pop Rock,false,ACOUSTIC
-Ain't That Lonely Yet,Dwight Yoakam,F,3:10,107,,,,,,,,DEF:D:DwightYoakam:AintThatLonelyYet,,6,FULL,Country,,false,ACOUSTIC
+Ain't That Lonely Yet,Dwight Yoakam,F,3:10,107,4,RC,,,,,,DEF:D:DwightYoakam:AintThatLonelyYet,,6,FULL,Country,,false,ACOUSTIC
 Fast As You,Dwight Yoakam,E,4:30,126,8,RC,,,,,,DEF:D:DwightYoakam:FastAsYou,,7,FULL,Country Rock,,false,ELECTRIC
 Little Sister,Dwight Yoakam,E,3:00,144,4,BB,O14,,,,,DEF:D:DwightYoakam:LittleSister,LittleSister,7,FULL,Country Rock,,false,ELECTRIC
 Can't Get You Out Of My Head,ELO,C,4:00,85,,,,,,,,DEF:E:ELO:CantGetYouOutOfMyHead,,8,FULL,Dance Pop,,true,ELECTRIC
@@ -319,7 +319,6 @@ Tonight I Wanna Cry,Keith Urban,G,3:59,104,,,,,,,,JKL:K:KeithUrban:TonightIWanna
 Breakaway,Kelly Clarkson,Am,3:45,,6,RC,A01,,,,3/4,JKL:K:KellyClarkson:Breakaway,Break  Away,7,FULL,Pop Rock,,true,ELECTRIC
 Since U Been Gone,Kelly Clarkson,G,3:10,,8,RC,A01,,,,,JKL:K:KellyClarkson:SinceUBeenGone,SinceUGone,8,FULL,Pop Rock,,true,ELECTRIC
 Everyone She Knows,Kenny Chesney,F,,,,,,,,,,JKL:K:KennyChesney:EveryoneSheKnows,,4,FULL,Country,,false,ACOUSTIC
-Dancin' In The Moonlight,King Harvest,Cm,3:00,110,,,,,,,,JKL:K:KingHarvest:DancinInTheMoonlight,,7,FULL,Pop Rock,,true,ELECTRIC
 Get Down On It,Kool and the Gang,Em,4:00,,,,,,,,,JKL:K:KoolAndTheGang:GetDownOnIt,,7,FULL,Funk,Disco,true,ELECTRIC
 4x4xU,Lainey Wilson,G,,,,,,,,,,JKL:L:LaineyWilson:4x4xU,,5,FULL,Country,,false,ACOUSTIC
 You Say,Lauren Daigle,F,4:00,148,,,M25,,,,,JKL:L:LaurenDaigle:YouSay,,3,FULL,Pop,Christian,false,ACOUSTIC
@@ -534,6 +533,7 @@ Calling San Francisco,Tommy Castro and the Painkillers,G,,,,,,,,,,STU:T:TommyCas
 Nasty Habits,Tommy Castro and the Painkillers,C,,,,,,,,,,STU:T:TommyCastroAndThePainkillers:NastyHabits,,6,FULL,Blues Rock,,false,ELECTRIC
 Jenny 867-5309,Tommy Tutone,F#m,3:55,138,8,RC,P55,,P13,,,STU:T:TommyTutone:Jenny-867-5309,Jenny 8675,8,FULL,Rock,,true,ELECTRIC
 You Wanted More,Tonic,E,,114,,,,,,,,STU:T:Tonic:YouWantedMore,,6,FULL,Alternative,,false,ELECTRIC
+Dancin' In The Moonlight,Toploader,Cm,3:30,119,4,RC,,,,,,STU:T:Toploader:DancinInTheMoonlight,,,,,,,
 Hey Soul Sister,Train,B,,,,,,,,,,STU:T:Train:HeySoulSister,,7,FULL,Pop Rock,,true,ELECTRIC
 Handle With Care,Traveling Wilburys,G,3:18,122,4,RC,M22,,P12,,,STU:T:TravelingWilburys:HandleWithCare,HandleWCare,5,FULL,Rock,,false,ACOUSTIC
 T-R-O-U-B-L-E,Travis Tritt,F,2:45,178,4,RC,,,,,,STU:T:TravisTritt:TROUBLE,Trouble,7,FULL,Country,,false,ELECTRIC
