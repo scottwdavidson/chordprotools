@@ -4,11 +4,13 @@
 {duration: 3:00}
 {tempo: 120}
 {time: F}
-{meta: countin: 8}
+{meta: countin: 4}
+{meta: backing: RC}
 {meta: performance: A}
 
 {comment:***********************************************}
-{comment:**  meta: countin: 8   }
+{comment:**  meta: countin: 4   }
+{comment:**  meta: backing: RC   }
 {comment:**  meta: performance: A   }
 {comment:***********************************************}
 
