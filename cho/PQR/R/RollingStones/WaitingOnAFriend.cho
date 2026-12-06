@@ -4,10 +4,12 @@
 {duration: 4:20}
 {tempo: 114}
 {meta: nord: P55}
+{meta: countin: 4}
 {meta: backing: RC}
 
 {comment:***********************************************}
 {comment:**  meta: nord: P55   }
+{comment:**  meta: countin: 4   }
 {comment:**  meta: backing: RC   }
 {comment:***********************************************}
 
