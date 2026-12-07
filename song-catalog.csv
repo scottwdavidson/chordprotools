@@ -232,8 +232,8 @@ Carefree Highway,Gordon Lightfoot,E,2:20,85,,,N52,,,E,,GHI:G:GordonLightfoot:Car
 Sundown,Gordon Lightfoot,G,3:00,106,,,,,,,,GHI:G:GordonLightfoot:Sundown,,,,,,,ACOUSTIC
 Friend Of The Devil,Grateful Dead,G,3:10,110,,,,,,,,GHI:G:GratefulDead:FriendOfTheDevil,,4,FULL,Folk Rock,,false,ACOUSTIC
 Good Riddance (Time Of Your Life),Green Day,G,2:10,95,,,,,,,,GHI:G:GreenDay:GoodRiddance,,3,FULL,Alternative,Punk,true,ELECTRIC
-Breakup Song,Greg Kihn,Am,2:49,136,4,,P41,,,F#m,,GHI:G:GregKihn:BreakupSong,Brkup Song,7,FULL,Rock,,false,ELECTRIC
-Breakup Song,Greg Kihn,F#m,2:49,136,4,,P41,,,F#m,,GHI:G:GregKihn:BreakupSong-f#m,Brkup Song,7,FULL,Rock,,false,ELECTRIC
+Breakup Song,Greg Kihn,Am,2:49,136,4,BB,P41,,,F#m,,GHI:G:GregKihn:BreakupSong,Brkup Song,7,FULL,Rock,,false,ELECTRIC
+Breakup Song,Greg Kihn,F#m,2:49,136,4,BB,P41,,,F#m,,GHI:G:GregKihn:BreakupSong-f#m,Brkup Song,7,FULL,Rock,,false,ELECTRIC
 Undun,Guess Who,Em,3:30,100,,,,,,,,GHI:G:GuessWho:Undun,,5,FULL,Rock,,false,ELECTRIC
 Hearts Are Gonna Roll,Hal Ketchum,D,3:15,100,8,RC,P21,,P13,,,GHI:H:HalKetchum:HeartsAreGonnaRoll,HeartsGonna,6,FULL,Country,,false,ACOUSTIC
 Past The Point Of Rescue,Hal Ketchum,Em,2:43,96,8,RC,O:24,,,Em,,GHI:H:HalKetchum:PastThePointOfRescue,Past  Point,3,FULL,Country,,false,ELECTRIC
