@@ -436,8 +436,8 @@ Time For Me To Fly,REO Speedwagon,D,5:20,84,,,,,,C,,PQR:R:ReoSpeedwagon:TimeforM
 Time For Me To Fly,REO Speedwagon,C,5:20,84,,,,,,C,,PQR:R:ReoSpeedwagon:TimeforMeToFly-c,,5,FULL,Rock,,false,ELECTRIC
 When She Cries,Restless Heart,A,,113,,,,,,,,PQR:R:RestlessHeart:WhenSheCries,,3,FULL,Country,Ballad,false,ACOUSTIC
 You Take My Breath Away,Rex Smith,Bb,,96,,,,,,,,PQR:R:RexSmith:YouTakeMyBreathAway,,2,FULL,Pop,Ballad,false,ACOUSTIC
-Steal Away,Robbie Dupree,F,3:00,120,4,RC,,,,A,F,PQR:R:RobbieDupree:StealAway,,5,FULL,Soft Rock,,false,ACOUSTIC
-Steal Away,Robbie Dupree,A,3:00,120,4,RC,,,,A,F,PQR:R:RobbieDupree:StealAway-a,,5,FULL,Soft Rock,,false,ACOUSTIC
+Steal Away,Robbie Dupree,F,3:00,120,4,RC,,,,F,F,PQR:R:RobbieDupree:StealAway,,5,FULL,Soft Rock,,false,ACOUSTIC
+Steal Away,Robbie Dupree,A,3:00,120,4,RC,,,,F,F,PQR:R:RobbieDupree:StealAway-a,,5,FULL,Soft Rock,,false,ACOUSTIC
 Bad Case Of Lovin' You,Robert Palmer,E,2:50,146,8,RC,,,,,,PQR:R:RobertPalmer:BadCaseOfLovinYou,BadCaseLove,8,FULL,Rock,,false,ELECTRIC
 Every Kinda People,Robert Palmer,F,,,,,,,,,,PQR:R:RobertPalmer:EveryKindaPeople,,6,FULL,Reggae,Pop Rock,false,ELECTRIC
 Can't Let Go,Robert Plant,E,2:50,176,4,RC,O15,,,,,PQR:R:RobertPlant:CantLetGo,Cant  LetGo,4,FULL,Rock,Folk,false,ELECTRIC

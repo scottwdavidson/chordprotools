@@ -6,12 +6,12 @@
 {time: F}
 {meta: countin: 4}
 {meta: backing: RC}
-{meta: performance: A}
+{meta: performance: F}
 
 {comment:***********************************************}
 {comment:**  meta: countin: 4   }
 {comment:**  meta: backing: RC   }
-{comment:**  meta: performance: A   }
+{comment:**  meta: performance: F   }
 {comment:***********************************************}
 
 {start_of_part: Intro}
