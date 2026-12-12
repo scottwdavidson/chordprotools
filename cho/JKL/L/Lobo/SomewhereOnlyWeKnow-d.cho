@@ -1,10 +1,18 @@
 {title: Somewhere Only We Know}
-{artist: Keane}
+{artist: Lobo}
 {key: D}
 {duration: 3:45}
 {tempo: 102}
+{meta: nord: P55}
+{meta: countin: 4}
+{meta: backing: BB}
+{meta: performance: D}
 
 {comment:***********************************************}
+{comment:**  meta: nord: P55   }
+{comment:**  meta: countin: 4   }
+{comment:**  meta: backing: BB   }
+{comment:**  meta: performance: D   }
 {comment:***********************************************}
 
 {start_of_part: Intro}
@@ -44,9 +52,9 @@
 [Em7] And if you have a [D/F#]minute, why don't [A]we go
 [Em7] Talk about it [D/F#]somewhere only [A]we know?
 [Em7] This could be the [D/F#]end of every[A]thing
-[G]So why don't we go
-[A]Somewhere only [D]we know?[G]
-So[A]mewhere only we know?[G][A]
+[Gmaj7]So why don't we go
+[A]Somewhere only we know?
+[D]_[Dmaj7]_[Em]_So[A]mewhere only we know?[A]
 {end_of_chorus}
 
 
@@ -65,11 +73,23 @@ This could be the [D/F#]end of every[A]thing
 So why don't we[A] go[Em7]
 {end_of_chorus}
 
+{start_of_chorus: Chorus 1}
+[Em7] And if you have a [D/F#]minute, why don't [A]we go
+[Em7] Talk about it [D/F#]somewhere only [A]we know?
+[Em7] This could be the [D/F#]end of every[A]thing
+[Gmaj7]So why don't we go
+[A]Somewhere only we know?
+[D]_[Dmaj7]_[Em]_So[A]mewhere only we know?[A]
+{end_of_chorus}
+
+
 {start_of_part: Outro}
-Oh,[D/F#] [A] [Em7] oh
-[D/F#] [A] [Em7] This could be the [D/F#]end of every[A]thing
-[G]So why don't we go
-[A]Somewhere only [D]we know
-[G] So[A]mewhere only we know[G]
-[A]Somewhere only [G]we know?[D]
+[Em7] This could be the [D/F#]end of every[A]thing
+[Gmaj7]So why don't we go
+[A]Somewhere only we know?
+[D]_[Dmaj7]_[Em]_So[A]mewhere only we know?[A]
+
+
+. | [D]   . . . | [Dmaj7/C#] . .    . | 
+. | [Em7] . . . | [Asus4]   . [A7] . | 
 {end_of_part}
