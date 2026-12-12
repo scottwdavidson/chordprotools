@@ -3,15 +3,21 @@
 {key: C}
 {duration: 3:30}
 {tempo: 78}
+{meta: nord: P55}
 {meta: countin: 8}
+{meta: backing: BB}
+{meta: performance: C}
 
 {comment:***********************************************}
+{comment:**  meta: nord: P55   }
 {comment:**  meta: countin: 8   }
+{comment:**  meta: backing: BB   }
+{comment:**  meta: performance: C   }
 {comment:***********************************************}
 
 {start_of_part: Intro}
-| [C] . . . | [Dm7] . . . |
-| [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
 {end_of_part}
 
 {start_of_verse}
@@ -22,7 +28,7 @@ Cause [C]I'd hear laughter [Dm]coming through your [C]door__[Dm]
 {end_of_verse}
 
 {start_of_part: Interlude}
-| [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
 {end_of_part}
 
 
@@ -41,12 +47,12 @@ So[F] don't ex[Em]pect [Dm]me to be your [C]friend
 {end_of_chorus}
 
 {start_of_part: Interlude}
-| [C] . . . | [Dm7] . . . |
-| [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
 {end_of_part}
 
 {start_of_verse}
-I don't [C]walk down through the [D]village or other [C]places__[Dm]
+I don't [C]walk down through the [Dm7]village or other [C]places__[Dm]
 [C]That we used to go[Dm] to all the tim[C]e__[Dm]
 I'm [C]trying to e[Dm]rase you from my m[C]emory__[Dm]
 [C]Cause thinking of [Dm]you jumbles up my [Gsus2]mind[G]
@@ -60,17 +66,18 @@ So[F] don't ex[Em]pect [Dm]me to be your [C]friend
 {end_of_chorus}
 
 {start_of_part: Interlude}
-| [C] . . . | [Dm7] . . . |
-| [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
+. | [F] . . . | [G]   . . . |
 
-| [C] . . . | [Dm7] . . . |
-| [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . |
 {end_of_part}
 
 {start_of_verse}
 You [C]always act so [Dm]happy when I se[C]e you__[Dm]
-You [C]smile that way you [D]take my hand and [C]then__[Dm]
-You [C]introduce me [D]to your latest [C]lover__[Dm]
+You [C]smile that way you [Dm7]take my hand and [C]then__[Dm]
+You [C]introduce me [Dm7]to your latest [C]lover__[Dm]
 That's [C]when I feel the [Dm]walls start crashing [Gsus2]in__[G]
 {end_of_verse}
 
@@ -83,9 +90,9 @@ So[F] don't ex[Em]pect [Dm]me to be your [C]friend
 {end_of_chorus}
 
 {start_of_part: Outro}
-| [C] . . . | [Dm7] . . . |
-| [C] . . . | [Dm7] . . . | 
+. | [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . | 
 
-| [C] . . . | [Dm7] . . . |
-| [C] . . . | [Dm7] . . . | 
+. | [C] . . . | [Dm7] . . . |
+. | [C] . . . | [Dm7] . . . | 
 {end_of_part}
