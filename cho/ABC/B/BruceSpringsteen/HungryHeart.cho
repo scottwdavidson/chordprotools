@@ -5,12 +5,13 @@
 {tempo: 120}
 {meta: countin: 4}
 {meta: backing: RC}
+{meta: performance: A}
 
 {comment:***********************************************}
 {comment:**  meta: countin: 4   }
 {comment:**  meta: backing: RC   }
+{comment:**  meta: performance: A   }
 {comment:***********************************************}
-
 
 {start_of_part: Intro}
 | [C] .  .  .  | [Am7]  .  .  .  | [Dm7]  .  .  .  | [F/G]  .  .  .  |
