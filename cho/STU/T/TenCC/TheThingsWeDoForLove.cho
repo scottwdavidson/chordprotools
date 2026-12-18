@@ -1,63 +1,89 @@
 {title: The Things We Do For Love}
 {artist: 10cc}
-{key: D}
-{duration: }
-{tempo: }
+{key: Bbm}
+{duration: 3:00}
+{tempo: 106}
 
 {comment:***********************************************}
 {comment:***********************************************}
 
 {start_of_part: Intro}
-[D] [F#m] [Bm] [D7] [G] [Em] [A]
+. | [G/A] . . . | [D/A] . . . | 
+. | [G/A] . . . | [D/A] . . . |
+. | [G/A] . . . | [D/A] . . . |
+. | [G/A] . . . | [Am]  . . . |
 {end_of_part}
 
-{start_of_verse: Verse 1}
-[D] Too many broken hearts have [F#m] fallen in the river
-[Bm] Too many lonely souls have [D7] drifted out to sea
-[G] You lay your person down and [Em] gie a little take
-[F#m] But then the love you take is [B7] gonna start a ache
-[Em] Ooh, you gotta make it [A] easy on me
-{end_of_verse}
+{comment: Verse 1}
+[Bbm] Too many broken hearts have [Gb]fallen in the river
+[Db] Too many lone[Ab/C]ly souls have [Eb]drifted out to sea
+[Gb] You lay your bets and then you [F]pay the price
+The [Ebm]things we do for [Db]love
+The [Ab]things we do for [Db]love
 
-{start_of_verse: Verse 2}
-[D] You walking in the park and [F#m] dancing in the dark
-[Bm] Walkin' in the rain, you're [D7] gettin' wet
-[G] You're checkin' out the night, you're [Em] lookin' for a bite
-[F#m] You're findin' out that love has [B7] got you on the run
-[Em] Ooh, you gotta make it [A] easy on me
-{end_of_verse}
+{comment: Verse 2}
+[Bbm] Communication is the [Gb]problem to the answer
+[Db] You've got her num[Ab/C]ber
+And your [Eb]hand is on the phone
+[Gb] The weather's turned and all the [F]lines are down
+The [Ebm]things we do for [Db]love
+The [Ab]things we do for [Db]love
+Like walking in the [Db]rain and the snow
 
-{start_of_part: Pre-Chorus}
-[F] Ooh, you make me [C] love you
-[F] Ooh, you make me [C] cry
-[F] Ooh, you make me [C] love you [A]
-{end_of_part}
+{comment: Pre-Chorus}
+When there's nowhere to go
+And you're [Ebm]feelin' like a [Db]part of you is [Ab]dying
+And you're [Bbm]looking for the [Db]answer in her ey[Gb]es[Eb]
+You [Ab]think you're gonna break[F] up
+Then she [Bbm]says she wants to [Gbm]make up
 
-{start_of_chorus: Chorus}
-[D] Communication breakdown, [F#m] million miles an hour
-[Bm] Communication breakdown, [Am7] turn up the [D7] power
-[G] Rough boy, [F#m] lonely boy, [Em] hanging on the [A] web
-[G] Communication [F#m] breakdown, [Em] drive you out of your [A] head
-[G] The things we [A] do for [D] love (The things we do for love)
-[G] The things we [A] do for [D] love (The things we do for love)
-{end_of_chorus}
+{comment: Chorus}
+[A]Ooh you made me [D]love you
+[A]Ooh you've got a wa[D]y
+[A]Ooh you had me [D]crawling up the [Am]wall
 
-{start_of_part: Interlude / Solo}
-[D] [F#m] [Bm] [D7] [G] [Em] [A]
-{end_of_part}
+{comment: Solo}
+[Bbm][Gb][Db][Ab/C][Eb]
+[Gb][F][Ebm][Db][Ab]
+[Db] Like walking in the [Db]rain and the snow
 
-{start_of_part: Pre-Chorus}
-[F] Ooh, you make me [C] love you
-[F] Ooh, you make me [C] cry
-[F] Ooh, you make me [C] love you [A]
-{end_of_part}
+{comment: Pre-Chorus}
+When there's nowhere to go
+And you're [Ebm]feelin' like a [Db]part of you is [Ab]dying
+And you're [Bbm]looking for the [Db]answer in her ey[Gb]es[Eb]
+You [Ab]think you're gonna break[F] up
+Then she [Bbm]says she wants to [Gbm]make up
 
-{start_of_chorus: Chorus & Outro}
-[D] Communication breakdown, [F#m] million miles an hour
-[Bm] Communication breakdown, [Am7] turn up the [D7] power
-[G] Rough boy, [F#m] lonely boy, [Em] hanging on the [A] web
-[G] Communication [F#m] breakdown, [Em] drive you out of your [A] head
-[G] The things we [A] do for [D] love (The things we do for love)
-[G] The things we [A] do for [D] love (The things we do for love)
-[G] The things we [A] do for [D] love [D]
-{end_of_chorus}
+{comment: Chorus}
+[A]Ooh you made me [D]love you
+[A]Ooh you've got a wa[D]y
+[A]Ooh you had me [D]crawling up the [Am]wall
+
+{comment: Verse 3}
+[Bbm] A compromise would surely [Gb]help the situation
+[Db] Agree to [Ab/C]disagree
+But [Eb]disagree to part
+[Gb] When after all it's just a [F]compromise of
+The [Ebm/Gb]things we do for [Db]love
+
+{comment: Outro}
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+[Fade Out]
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for [Db]love
+The [Ab]things we do for
