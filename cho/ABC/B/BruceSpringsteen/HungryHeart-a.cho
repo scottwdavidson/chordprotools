@@ -1,0 +1,102 @@
+{title: Hungry Heart}
+{artist: Bruce Springsteen}
+{key: A}
+{duration: 3:10}
+{tempo: 120}
+{meta: countin: 4}
+{meta: backing: RC}
+{meta: performance: A}
+
+{comment:***********************************************}
+{comment:**  meta: countin: 4   }
+{comment:**  meta: backing: RC   }
+{comment:**  meta: performance: A   }
+{comment:***********************************************}
+
+{start_of_part: Intro}
+| [A] .  .  .  | [F#m7]  .  .  .  | [Bm7]  .  .  .  | [D/E]  .  .  .  |
+
+| [A] .  .  .  | [F#m7]  .  .  .  | [Bm7]  .  .  .  | [D/E]  .  .  .  |
+{end_of_part}
+
+
+{start_of_verse: Verse 1}
+[A] Got a wife and kids in [F#m7]Baltimore, Jack.
+I went [Bm7]out for a ride and I [D/E]never went back.
+[A] Like a river that don't [F#m7]know where it's flowing,
+[Bm7] I took a wrong turn and I [D/E]just kept going.
+{end_of_verse}
+
+
+{start_of_chorus: Chorus}
+[A] Everybody's got a [F#m7]hungry heart.
+[Bm7] Everybody's got a [D/E]hungry heart.
+[A] Lay down your money and you [F#m7]play your part.
+[Bm7] Everybody's got a [D/E]hu_hu_hungry
+
+| [A] .  .  .  | [F#m7]  .  .  .  | [Bm7]  .  .  .  | [D/E]  .  .  .  |
+  heart.
+{end_of_chorus}
+
+ 
+{start_of_verse: Verse  2}
+[A] I met her in a Kin[F#m7]gstown bar.
+[Bm7] We fell in love I knew it [D/E]had to end.
+[A] We took what we had and we [F#m7]ripped it apart.
+[Bm7] Now here I am down in [D/E]Kingstown again.
+{end_of_verse}
+
+
+{start_of_chorus: Chorus}
+[A] Everybody's got a [F#m7]hungry heart.
+[Bm7] Everybody's got a [D/E]hungry heart.
+[A] Lay down your money and you [F#m7]play your part.
+[Bm7] Everybody's got a [D/E]hu_hu_hungry
+{end_of_chorus}
+
+
+{start_of_part: Organ Solo}
+| [C] .  .  .  | [Am7]  .  .  .  | [Dm7]  .  .  .  | [F/G]  .  .  .  |
+  heart________     Na na na na na na.  Ohh
+
+| [C] .  .  .  | [Am7]  .  .  .  | [Dm7]  .  .  .  | [E7]  .  .  .  |
+                               Na na na na na na
+{end_of_part}
+
+
+{start_of_verse: Verse 3}
+[A] Everybody needs a [F#m7]place to rest.
+[Bm7] Everybody wants to [D/E]have a home.
+[A] Don't make no difference what no[F#m7]body says.
+[Bm7] Ain't nobody like to [D/E]be alone. Ohh...
+{end_of_verse}
+
+
+{start_of_chorus: Chorus}
+[A] Everybody's got a [F#m7]hungry heart.
+[Bm7] Everybody's got a [D/E]hungry heart.
+[A] Lay down your money and you [F#m7]play your part.
+[Bm7] Everybody's got a [D/E]hu_hu_hungry
+{end_of_chorus}
+
+
+{start_of_part: Outro}
+| [A] .  .  .  | [F#m7]  .  .  .  | [Bm7]  .  .  .  | [D/E]  .  .  .  |
+  heart._______            Oh, yea______.     Hungry heart
+  (Everybody's got a hungry heart.  Everybody's got a hungry heart)
+
+| [A] .  .  .  | [F#m7]  .  .  .  | [Bm7]  .  .  .  | [D/E]  .  .  .  |
+                      Oh, yea______.
+(Lay down your money and you play your part. Everybody's got a hungry heart)
+
+| [A] .  .  .  | [F#m7]  .  .  .  | [Bm7]  .  .  .  | [D/E]  .  .  .  |
+                      Na na na na na na.
+(Ahhhhhhh_______    Ahhhhhhh_______)
+
+| [A] .  .  .  | [F#m7]  .  .  .  | [Bm7]  .  .  .  | [D/E]  .  .  .  |
+                      Na na na na na na.
+(Ahhhhhhh_______    Ahhhhhhh_______)
+
+
+[A]
+{end_of_part}
