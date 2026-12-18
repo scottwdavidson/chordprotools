@@ -1,7 +1,7 @@
 {title: Fast As You}
 {artist: Dwight Yoakam}
 {key: E}
-{duration: 4:30}
+{duration: 4:10}
 {tempo: 126}
 {meta: countin: 8}
 {meta: backing: RC}
@@ -11,97 +11,161 @@
 {comment:**  meta: backing: RC   }
 {comment:***********************************************}
 
-{start_of_part: Intro}
-[E]
+
+{start_of_part: Intro - Main Riff - Guitar Only}
+| [E]  .  .  .  | [E]  .  .  .  |
 {end_of_part}
 
 
-{comment: Pre-Verse}
-[E]
+{start_of_part: Intro - Main Riff - Guitar and Organ}
+| [E]  .  .  .  | [E]  .  .  .  |
+{end_of_part}
+
+
+{start_of_part: Intro - Main Riff - Full Band}
+| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+{end_of_part}
 
 
 {start_of_verse: Verse 1}
 [E]Maybe someday I'll be strong
-Maybe it won't be long
+[E]Maybe it won't be long
 [A]I'll be the one who's tough
 [E]You'll be the one who's got it rough
-[F#]It won't be long and
-[A]Maybe I'll be real [E]strong
+[F#]It won't be long and [A]maybe I'll be real
+
+| [E]  .  .  .  | [E]  .  .  .  |
+  strong
 {end_of_verse}
 
 
 {start_of_verse: Verse 2}
 [E]Maybe I'll do things right
-Maybe I'll start tonight
+[E]Maybe I'll start tonight
 [A]You'll learn to cry like me
 [E]Baby let's just wait and see
-[F#]Maybe I'll start to[A]night
-And do things [E]right
+[F#]Maybe I'll start to[A]night and do things
+
+| [E]  .  .  .  | [E]  .  .  .  |
+  right
 {end_of_verse}
 
 
 {start_of_chorus: Chorus}
-[A]You'll control me
-And oh so boldly
-Rule me 'til I'm free[E]
-'Til the [A]pain that shakes me
-Finally makes me
-Get up off of my [B7]knees
+[A]You'll control me and oh so boldly ... rule me 'til I'm
+
+| [E]  .  .  .  | [E]  .  .  .  |
+  free
+
+'Til the [A]pain that shakes me finally makes me ... get up off of my
+
+| [B7]  .  .  .  | [B7]  .  .  .  |
+  knees__ Yea, yea, yea, yea
 {end_of_chorus}
 
 
 {start_of_verse: Verse 3}
 [E]Maybe I'll be as fast as you
-Maybe I'll break hearts too
+[E]Maybe I'll break hearts too
 But [A]I think that you'll slow down
 [E]When your turn to hurt comes around
-[F#]Maybe I'll break hearts
-[A]And be as fast as [E]you
+
+[F#]Maybe I'll break hearts and [A]be as fast as
+
+| [E] . . . | [E]
+  you              Ahh...
 {end_of_verse}
 
 
 {start_of_part: Guitar Solo 1}
-[E][A][E][F#]
-[A][E]
+| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+
+| [A]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+
+| [F#]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
 {end_of_part}
 
 
 {start_of_chorus: Chorus}
-[A]You'll control me
-Oh so boldly
-Rule me 'til I'm free[E]
-'Til the [A]pain that shakes me
-Finally makes me
-Get up off of my [B7]knees
+[A]You'll control me and oh so boldly ... rule me 'til I'm
+
+| [E]  .  .  .  | [E]  .  .  .  |
+  free
+
+'Til the [A]pain that shakes me finally makes me ... get up off of my
+
+| [B7]  .  .  .  | [B7]  .  .  .  |
+  knees__ Yea, yea, yea, yea
 {end_of_chorus}
 
 
-{start_of_verse: Verse 3}
+{start_of_verse: Verse 4}
 [E]Maybe I'll be as fast as you
-Maybe I'll break hearts too
+[E]Maybe I'll break hearts too
 But [A]I think that you'll slow down
 [E]When your turn to hurt comes around
-[F#]Maybe I'll break hearts
-[A]And be as fast as [E]you
-[F#]Maybe I'll break hearts
-[A]And be as fast as [E]you
-Oh, sucker[E]
+
+[F#]Maybe I'll break hearts and [A]be as fast as
+
+| [E]  .  .  .  | [E]  .  .  .  |
+  you
+
+[F#]Maybe I'll break hearts and [A]be as fast as
+
+| [E]  .  .  .  | [E]
+  you              oh, sucker...
 {end_of_verse}
 
 
-{start_of_part: Guitar Solo 2}
-[E][A][E][F#]
-[A][E]
-[E]Yeah, I'll be strong, it won't be long
-[A] I'll be the one who's tough
-[E] You'll be the one who's got it rough
-[F#]   [A]  [E]  [E]  [A] You'll learn to cry like me
-[E] Baby let's just wait and see
-[F#]   [A]  [E]  [E] Yeah, maybe I'll be fast as you
-Maybe I'll break hearts too[A][E][F#][A][E]
+
+{start_of_part: Outro - Main Riff - Guitar Only}
+| [E]  .  .  .  | [E]  .  .  .  |
 {end_of_part}
 
 
-{start_of_part: Outro}
-[E]
+{start_of_part: Outro - Main Riff - Guitar and Organ}
+| [E]  .  .  .  | [E]  .  .  .  |
+{end_of_part}
+
+
+{start_of_part: Outro Guitar Solo}
+| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+
+| [A]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+
+| [F#]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+
+
+
+| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+(Yeah, I'll be strong...  Maybe it won't be long)
+
+| [A]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+(I'll be the one who's tough... You'll be the one who's got it rough)
+
+| [F#]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+
+
+
+| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+(Ha ha ha...)
+
+| [A]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+(You'll learn to cry like me... Well let's just wait and see)
+
+| [F#]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+
+
+
+| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+(Yeah, maybe I'll be fast as you... Maybe I'll break hearts too)
+
+| [A]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+(Ha ha ha...)
+
+| [F#]  .  .  .  | [A]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+(ha ha ha...)
+
+
+[E] (ad lib ending)
 {end_of_part}
