@@ -13,7 +13,7 @@
 
 {start_of_part: Intro (keys only)}
 . | [Fm9] . .      . | [Bb] . . . | 
-. | [Eb]  . [Bb/D] . | [Cm] . [Bb] . | 
+. | [Eb]  . [Bb/D] . | [Cm] . . . | 
 
 . | [Fm9] . .      . | [Bb] . . . | 
 . | [Eb]  . [Bb/D] . | [Cm] . . . | 
@@ -29,6 +29,20 @@ Everybody's dan[Eb]cin' i[Bb/D]n
 the mo[Cm]onlight
 {end_of_verse}
 
+{start_of_part: Instrumental}
+. | [Fm9] . .      . | [Bb] . . . | 
+. | [Eb]  . [Bb/D] . | 
+{end_of_part}
+
+
+{start_of_verse: Verse 2}
+[Cm]  Everybody here
+[Fm]  is outta sight [Bb]they don't b[Eb]ark and [Bb/D]they don't bite[Cm]
+They ke[Cm/Bb]ep  things loos[Fm]e, they keep things light
+[Bb]  Everybody was dan[Eb]cin' in[Bb/D] the mo[Cm]onlight [Cm/Bb]
+{end_of_verse}
+
+
 {start_of_chorus: Chorus}
 Dan[Fm]cin' in the moonlight[Bb]
 Everybody's fee[Eb]lin' warm[Bb/D] and brig[Cm]ht
@@ -36,6 +50,45 @@ It's such [Cm/Bb]a fine[Fm]  and natural sight
 [Bb]  Everybody's dan[Eb]cin' i[Bb/D]n the mo[Cm]onlight [Cm/Bb]
 {end_of_chorus}
 
+{start_of_part: Instrumental}
+. | [Fm9] . .      . | [Bb] . . . | 
+. | [Eb]  . [Bb/D] . | 
+{end_of_part}
+
+
+{start_of_verse: Verse 3}
+[Cm]  We like our fun[Fm]  and we never fight
+[Bb]  You can't dance and [Eb]stay uptight[Bb]
+It's a su[Cm]pernatural[Fm]  delight
+[Bb]  Everybody was dan[Eb]cin' in[Bb] the mo[Cm]onlight
+{end_of_verse}
+
+
+{start_of_chorus: Chorus}
+Dan[Fm]cin' in the moonlight[Bb]
+Everybody's fee[Eb]lin' warm[Bb/D]  and rig[Cm]ht
+It's such a fine[Fm]  and natural sight
+[Bb]  Everybody's dan[Eb]cin' in[Bb]  the mo[Cm]onlight
+{end_of_chorus}
+
+
+{start_of_part: Solo}
+. | [Fm] . .      . | [Bb] . .    . |
+. | [Eb] . [Bb/D] . | [Cm] . [Bb] . | 
+
+. | [Fm] . .      . | [Bb] . .    . |
+. | [Eb] . [Bb/D] . | 
+{end_of_part}
+
+{start_of_verse: Verse 3}
+[Cm]We [Cm/Bb]get it 
+on[Fm]  most every night [Bb] when the 
+[Eb]moon is [Bb/D]big and [Cm]bright
+It's a superna[Fm7]tural delight[Bb]
+Everybody's dan[Eb]cin' i[Bb/D]n
+the mo[Cm]onlight
+{end_of_verse}
+
 
 {start_of_chorus: Chorus}
 Dan[Fm]cin' in the moonlight[Bb]
@@ -44,14 +97,21 @@ It's such a fine[Fm]  and natural sight
 [Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
 {end_of_chorus}
 
-{start_of_chorus: Chorus}
+{start_of_chorus: Chorus ( light instrumental )}
 Dan[Fm]cin' in the moonlight[Bb]
 Everybody's fee[Eb]lin' warm[Bb/D]    and rig[Cm]ht
 It's such a fine[Fm]  and natural sight
 [Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
 {end_of_chorus}
 
-{start_of_chorus: Chorus}
+{start_of_chorus: Chorus (light instrumental)}
+Dan[Fm]cin' in the moonlight[Bb]
+Everybody's fee[Eb]lin' warm[Bb]    and rig[Cm]ht
+It's such a fine[Fm]  and natural sight
+[Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
+{end_of_chorus}
+
+{start_of_chorus: Chorus (light instrumental)}
 Dan[Fm]cin' in the moonlight[Bb]
 Everybody's fee[Eb]lin' warm[Bb]    and rig[Cm]ht
 It's such a fine[Fm]  and natural sight
