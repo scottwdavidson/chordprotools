@@ -551,8 +551,8 @@ Jump,Van Halen,C,3:55,130,,,,,,,,VWX:V:VanHalen:Jump,,9,FULL,Rock,,true,ELECTRIC
 Brown Eyed Girl,Van Morrison,G,3:01,149,8,RC,P55,,,,,VWX:V:VanMorrison:BrownEyedGirl,Brown EyGirl,7,FULL,Rock,Pop,true,ACOUSTIC
 Fall To Pieces,Velvet Revolver,C,3:30,72,,,,,,C,,VWX:V:VelvetRevolver:FallToPieces,FallToPieces,5,FULL,Rock,,false,ELECTRIC
 Blinding Lights,The Weeknd,Fm,3:20,171,,,,,,,,VWX:W:Weeknd:BlindingLights,,9,FULL,Synth Pop,,true,ELECTRIC
-Save Your Tears,The Weeknd,C,,,,,,,,,,VWX:W:Weeknd:SaveYourTears,,6,FULL,Synth Pop,,false,ELECTRIC
-Save Your Tears,The Weeknd,G,,,,,,,,,,VWX:W:Weeknd:SaveYourTears-g,,,,,,,
+Save Your Tears,The Weeknd,C,3:00,118,4,BB,O55,,,G,,VWX:W:Weeknd:SaveYourTears,,6,FULL,Synth Pop,,false,ELECTRIC
+Save Your Tears,The Weeknd,G,3:00,118,4,BB,O55,,,G,,VWX:W:Weeknd:SaveYourTears-g,,,,,,,
 Island In The Sun,Weezer,Em,3:00,115,4,RC,P54,,,,,VWX:W:Weezer:IslandInTheSun,IslandInSun,6,FULL,Alternative,,true,ELECTRIC
 Always On My Mind,Willie Nelson,G,3:45,100,,,,,,,,VWX:W:WillieNelson:AlwaysOnMyMind,,,,,,,
 Crazy,Willie Nelson,Eb,2:30,,,,,,,,,VWX:W:WillieNelson:Crazy,,2,FULL,Country,Ballad,false,ACOUSTIC
