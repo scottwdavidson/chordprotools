@@ -3,10 +3,12 @@
 {key: Am}
 {duration: 3:30}
 {tempo: 119}
+{meta: nord: P51}
 {meta: countin: 4}
 {meta: backing: RC}
 
 {comment:***********************************************}
+{comment:**  meta: nord: P51   }
 {comment:**  meta: countin: 4   }
 {comment:**  meta: backing: RC   }
 {comment:***********************************************}
