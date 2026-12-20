@@ -11,11 +11,15 @@
 {comment:**  meta: backing: RC   }
 {comment:***********************************************}
 
-{comment: Intro}
+{start_of_parT: Intro}
 . | [G] . [Gmaj7] . | [G6] . [Gmaj7] . |
 . | [G] . [Gmaj7] . | [G6] . [Gmaj7] . |
 
-{comment: Verse 1}
+. | [G] . [Gmaj7] . | [G6] . [Gmaj7] . |
+. | [G] . [Gmaj7] . | [G6] . [Gmaj7] . |
+{end_of_part}
+
+{start_of_verse: Verse 1}
 [G]Stay with [Am]me
 My [G]love I hope you'll al[Am]ways be
 [Dm7]Right here by my side[G7] if ever I [Csus4]needed you[C]
@@ -24,15 +28,18 @@ My [G]love I hope you'll al[Am]ways be
 Oh, I [G]feel so safe and [Am]so secure
 In [Dm7]everyday is [G7]such a perfect [Csus4]day to [C]spend
 [Dsus4] Alone with [D]you
-I will
+{end_of_verse}
 
-{comment: Chorus}
+{start_of_chorus: Chorus}
+I will ... 
 [G] Follow [Gmaj7]you will you[G6] follow [Gmaj7]me
 All the[G] days and [Gmaj7]nights that we[G6] know will [Gmaj7]be
 I will[G] stay with [Am]you will you[D] stay with [B7]me
 Just one[Em] single [D]tear in each[C] passing [D]year
+{end_of_chorus}
 
-{comment: Verse 2}
+
+{start_of_verse: Verse 2}
 [G] With the dark[Am]
 Oh I [G]see so very clear[Am]ly now
 [Dm7]All my fears are [G7]drifting by me so [Csus4]slowly [C]now
@@ -41,19 +48,24 @@ Oh I [G]see so very clear[Am]ly now
 The [G]night is long but [Am]you are here
 [Dm7]Close at hand, oh, I'm [G7]better for the [Csus4]smile you [C]give
 [Dsus4] And while I [D]live
-I will
+{end_of_verse}
 
-{comment: Chorus}
+
+{start_of_chorus: Chorus}
+I will ... 
 [G] Follow [Gmaj7]you will you[G6] follow [Gmaj7]me
 All the[G] days and [Gmaj7]nights that we[G6] know will [Gmaj7]be
 I will[G] stay with [Am]you will you[D] stay with [B7]me
 Just one[Em] single [D]tear in each[C] passing [D]year there will [G]be[Gmaj7]
+{end_of_chorus}
 
-{comment: Solo}
+
+{start_of_part: Solo}
 [G6][Gmaj7][G][Gmaj7][G6][Gmaj7][G][Am]
 [D][B7][Em][D]
+{end_of_part}
 
-{comment: Chorus}
+{start_of_chorus: Chorus}
 [C] [D] I will[G] follow [Gmaj7]you will you[G6] follow [Gmaj7]me
 All the[G] days and [Gmaj7]nights that we[G6] know will [Gmaj7]be
 I will[G] stay with [Am]you will you[D] stay with [B7]me
@@ -62,10 +74,12 @@ I will[G] follow [Gmaj7]you will you[G6] follow [Gmaj7]me
 All the[G] days and [Gmaj7]nights that we[G6] know will [Gmaj7]be
 I will[G] stay with [Am]you will you[D] stay with [B7]me
 Just one[Em] single [D]tear in each[C] passing [D]year
+{end_of_chorus}
 
-{comment: Outro}
+{start_of_part: Outro}
 I will[G] follow [Gmaj7]you will you[G6] follow [Gmaj7]me
 All the[G] days and [Gmaj7]nights that we[G6] know will [Gmaj7]be
 I will[G] stay with [Am]you will you[D] stay with [B7]me
 Just one[Em] single [D]tear in each[C] passing [D]year there will
 [G][Gmaj7][G6][Gmaj7][G][Gmaj7][G6][Gmaj7]
+{end_of_part}
