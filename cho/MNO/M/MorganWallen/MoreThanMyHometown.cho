@@ -4,82 +4,105 @@
 {duration: 3:10}
 {tempo: 126}
 {time: 4/4}
+{meta: countin: 8}
+{meta: backing: RC}
 {meta: performance: G}
 
 {comment:***********************************************}
+{comment:**  meta: countin: 8   }
+{comment:**  meta: backing: RC   }
 {comment:**  meta: performance: G   }
 {comment:***********************************************}
 
 {start_of_part: Intro}
-. | [F]  | [F]  | [Gm] | [Gm] |
-. | [Dm] | [Dm] | [Bb] | [Bb] |
+. | [F]  .  .  .  | [F]  .  .  .  | [Gm]  .  .  .  | [Gm]  .  .  .  | 
+. | [Dm]  .  .  .  | [Dm]  .  .  .  | [Bb]  .  .  .  | [Bb]  .  .  .  |
 {end_of_part}
 
-{start_of_verse}
+
+{start_of_verse: Verse 1}
 [F]Girl our mama's are best friends and so are we
-The whole to[Gm]wn was rooting for us like the home team
-[Dm]Most likely to settle down, plant a few roots real [Bb]deep and let 'em grow
+The w[Gm]hole town's rooting for us like the home team
+[Dm] Most likely to settle down, plant a few r[Bb]oots real deep and let 'em grow
 {end_of_verse}
 
-{start_of_verse}
-[F]We can't stop this real world from spinning us
-[Gm]Your bright lights called, I don't blame you for picking up
-[Dm]Your big dream bags are all packed up and ready to [Bb]go
-But I just need you to know
+
+{start_of_verse: Verse 2}
+[F]We can't stop this real world from spinning us.
+Your [Gm]bright lights called, I don't blame you for picking up.
+Your [Dm]big dream bags are all packed up and ready to [Bb]go.
+But I just need you to k[Bb]now
 {end_of_verse}
 
-{start_of_chorus}
-[F]That I love you more than a California sunset
-More than a beer [Gm]when you ain't 21 yet
-More than a Sun[Dm]day morning Lord turnin' some poor lost soul f[Bb]ound, Halleluiah bound
 
-Yeah, I love you [F]more than a feeling when a bass hits the hook
+{start_of_chorus} 
+That I love you mo[F]re than a California sunset
+More than a [Gm]beer when you ain't 21 yet
+More than a Sun[Dm]day morning Lord turnin' some poor lost souls
+'r[Bb]ound, and Hallelujah bound.
+
+Yeah, I love you mo[F]re than the feeling when the bass hits the hook
 When the g[Gm]uy gets the girl at the end of the book
-But baby, t[Dm]his might be the last time I get to lay [Bb]you down
-Cause I can't love you more than my hometo[F]wn [F][F]
+But baby, t[Dm]his might be the last time I get to lay you [Bb]down
+Cause I can't l[Bb]ove you more than my
+
+.| [F]  .  .  .  | [F]  .  .  .  | [F]  .  .  .  | [F]  .  .  .  |  
+hometown
 {end_of_chorus}
 
-{start_of_verse}
+
+{start_of_verse: Verse 3}
 [F]I ain't the runaway kind, I can't change that
 [Gm]My heart's stuck in these streets like the train tracks
-[Dm]City sky ain't the same black
+[Dm] City sky ain't the same black
 Ain't that a ma[Bb]p dot shame, man, to think that
 {end_of_verse}
 
-{start_of_chorus}
-[F]That I love you more than a California sunset
-More than a beer [Gm]when you ain't 21 yet
-More than a Sun[Dm]day morning Lord turnin' some poor lost soul f[Bb]ound, Halleluiah bound
 
-Yeah, I love you [F]more than the feeling when a bass hits the hook
+{start_of_chorus} 
+And I love you mo[F]re than a California sunset
+More than a [Gm]beer when you ain't 21 yet
+More than a Sun[Dm]day morning Lord turnin' some poor lost souls
+'r[Bb]ound, and Hallelujah bound.
+
+Yeah, I love you mo[F]re than the feeling when the bass hits the hook
 When the g[Gm]uy gets the girl at the end of the book
-But baby, t[Dm]his might be the last time I get to lay [Bb]you down
-Cause I can't love you more than my hometo[F]wn[F]
+But baby, t[Dm]his might be the last time I get to lay you [Bb]down
+Cause I can't l[Bb]ove you more than my
+
+.|  [F]   .   .   .   |  [F]   .   .   .   |
+hometown____.     Yea, you got a
 {end_of_chorus}
 
-{start_of_part: Bridge}
-Yeah, You g[F]ot a wild in your eyes that I just wasn't born with
-I'm a same [Gm]gas station cup of coffee in the mornin'
-I need a h[Dm]ouse on the hill, girl, not in 'em so hang onto [Bb]these words
-till them avenues help you forget 'em
-{end_of_part}
 
-{start_of_chorus}
-[F]That I love you more than a California sunset
-I love you [Gm]more in a 20 dollar sundress
+{start_of_part: Bridge}
+[F]wild in your eyes that I just wasn't born with
+I'm a s[Gm]ame gas station cup of coffee in the mornin'
+I need a h[Dm]ouse on the hill, girl, not in 'em
+So hang onto these w[Bb]ords till them avenues help you forget 'em
+{end_of_part}
+ 
+ 
+{start_of_chorus} 
+'Cause I love you m[F]ore than a California sunset
+I love you [Gm]more in a 20 dollar sundress 
 Hate that [Dm]loaded down car you got your keys in
 Girl, but I hate [Bb]even more that you're leavin'
 
-[F]'Cause, I love you more than the feeling when a bass hits the hook
+'Cause, I love you m[F]ore than the feeling when the bass hits the hook
 When the g[Gm]uy gets the girl at the end of the book
-But that [Dm]ain't you and me so I guess I'll see you [Bb]around
-Cause I can't love you more than my hometo[F]wn
+But that [Dm]ain't you and me so I guess I'll see you aroun[Bb]d
+'Cause I can't love you more than my hometo[F]wn
 {end_of_chorus}
 
-{start_of_part: Outro}
-[F]Love you more than my home[Gm]town
-Love you more than my home[Dm]town
-Love you more, baby, [Bb]love you more
 
-. | [F]  | [F]  | 
+{start_of_part: Outro}
+Love you more than my home[Gm]town
+Love you more than my home[Dm]town
+Love you more, baby, [Bb]love you more. [Bb]
+. | [F]  .  .  .  | [F]  .  .  .  | [F]  .  .  .  | [F]  .  .  .  | 
+
+. | [F]  .  .  .  | [F]  .  .  .  | [Bb]  .  .  .  | [Bb]  .  .  .  | 
+
+[F]
 {end_of_part}
