@@ -58,8 +58,10 @@ Twist & Shout,The Beatles,D,2:10,128,,,???,,,,,ABC:B:Beatles:TwistAndShout,,9,FU
 You Wont See Me,The Beatles,A,3:22,116,,,,,,,,ABC:B:Beatles:YouWontSeeMe,,5,FULL,Pop Rock,,false,ELECTRIC
 Fanny Be Tender With My Love,Bee Gees,E,4:00,97,,,,,,,,ABC:B:BeeGees:FannyBeTenderWithMyLove,,3,FULL,Pop,Ballad,false,ACOUSTIC
 How Deep Is Your Love,Bee Gees,Eb,3:30,103,,,M11,,,,,ABC:B:BeeGees:HowDeepIsYourLove,,3,FULL,Pop,Disco,true,ACOUSTIC
+I've Gotta Get A Message To You,Bee Gees,G,3:00,105,,,,,,,,ABC:B:BeeGees:IveGottaGetAMessageToYou,,,,,,,
 Run To Me,Bee Gees,A,,,,,,,,,,ABC:B:BeeGees:RunToMe,,3,FULL,Pop,Ballad,false,ACOUSTIC
 If I Said You Have A Beautiful Body,Bellamy Brothers,E,3:10,118,8,,P15,,,,,ABC:B:BellamyBrothers:IfISaidYouHaveABeautifulBody,,6,FULL,Country,,true,ACOUSTIC
+Key Largo,Bertie Higgins,G,3:00,114,,,,,,,,ABC:B:BertieHiggins:KeyLargo,,,,,,,
 Ain't No Sunshine,Bill Withers,Em,3:00,78,,,,,,,,ABC:B:BillWithers:AintNoSunshine,,3,FULL,Soul,R&B,true,ELECTRIC
 Lovely Day,Bill Withers,E,3:40,98,,,,,,,,ABC:B:BillWithers:LovelyDay,,5,FULL,Soul,,false,ELECTRIC
 Let Me Down Easy,Billy Currington,G,3:30,125,4,RC,P55,,,G,,ABC:B:BillyCurrington:LetMeDownEasy,Let MeDown,3,FULL,Country,,false,ACOUSTIC
@@ -189,6 +191,7 @@ Crocodile Rock,Elton John,G,3:10,151,8,RC,P25,,,G,,DEF:E:EltonJohn:CrocodileRock
 Daniel,Elton John,C,3:30,66,8,,N43,,,A,,DEF:E:EltonJohn:Daniel,Daniel,3,FULL,Pop,Ballad,false,ACOUSTIC
 Daniel,Elton John,A,3:30,66,8,,N43,,,A,,DEF:E:EltonJohn:Daniel-a,Daniel,3,FULL,Pop,Ballad,false,ACOUSTIC
 Rocket Man,Elton John,G,3:40,68,8,,N12,,,,,DEF:E:EltonJohn:RocketMan,,4,FULL,Pop,,true,ACOUSTIC
+Sacrifice,Elton John,Bb,3:15,110,,,,,,,,DEF:E:EltonJohn:Sacrafice,,,,,,,
 Tiny Dancer,Elton John,C,5:50,72,8,,P55,,,A,,DEF:E:EltonJohn:TinyDancer,Tiny  Dancer,4,FULL,Pop,,true,ACOUSTIC
 Tiny Dancer,Elton John,A,5:50,72,8,,P55,,,A,,DEF:E:EltonJohn:TinyDancer-a,Tiny  Dancer,4,FULL,Pop,,true,ACOUSTIC
 Your Song,Elton John,Eb,3:45,111,,,,,,,,DEF:E:EltonJohn:YourSong,,,,,,,ACOUSTIC
@@ -278,9 +281,9 @@ Unchain My Heart,Joe Cocker,Am,5:07,118,0,RC,O:24,,,,,JKL:J:JoeCocker:UnchainMyH
 Unchain My Heart (Extended),Joe Cocker,Am,5:07,118,0,RC,O:24,,,,,JKL:J:JoeCocker:UnchainMyHeartExtended,Unchn Heart,7,FULL,Rock,Soul,true,ELECTRIC
 Steppin' Out,Joe Jackson,F#,3:45,160,,,,,,Eb,,JKL:J:JoeJackson:SteppinOut,,6,FULL,Pop Rock,,false,ELECTRIC
 Steppin' Out,Joe Jackson,Eb,3:45,160,,,,,,Eb,,JKL:J:JoeJackson:SteppinOut-eb,,6,FULL,Pop Rock,,false,ELECTRIC
-"Take Me Home, Country Roads",John Denver,G,3:00,82,,,,,,,,JKL:J:JohnDenver:TakeMeHomeCountryRoads,,,,,,,ACOUSTIC
-On The Dark Side,John Fogerty,E,2:45,171,8,RC,P:55,,,D,,JKL:J:JohnFogerty:OnTheDarkSide,,,,,,,
-On The Dark Side,John Fogerty,D,2:45,171,8,RC,P:55,,,D,,JKL:J:JohnFogerty:OnTheDarkSide-d,,,,,,,
+On The Dark Side,John Cafferty,E,2:45,171,8,RC,P:55,,,D,,JKL:J:JohnCafferty:OnTheDarkSide,,,,,,,
+On The Dark Side,John Cafferty,D,2:45,171,8,RC,P:55,,,D,,JKL:J:JohnCafferty:OnTheDarkSide-d,,,,,,,
+"Take Me Home, Country Roads",John Denver,G,3:00,82,4,BB,P:55,,,,,JKL:J:JohnDenver:TakeMeHomeCountryRoads,,,,,,,ACOUSTIC
 Memphis In The Meantime,John Hiatt,E,,,,,,,,,,JKL:J:JohnHiatt:MemphisInTheMeantime,,6,FULL,Rock,Blues Rock,false,ELECTRIC
 Beautiful Boy,John Lennon,D,,100,,,,,,,,JKL:J:JohnLennon:BeautifulBoy,,2,FULL,Pop,Ballad,false,ACOUSTIC
 Jealous Guy,John Lennon,G,3:00,80,,,,,,,,JKL:J:JohnLennon:JealousGuy,,3,FULL,Pop,Ballad,false,ACOUSTIC
@@ -296,7 +299,7 @@ Jack And Diane,John Mellencamp,A,3:40,104,4,RC,,,,A,,JKL:J:JohnMellencamp:Jackan
 R.O.C.K. In The U.S.A,John Mellencamp,E,2:55,166,8,RC,,,,,,JKL:J:JohnMellencamp:ROCKInTheUSA,RockIn USA,8,FULL,Rock,,true,ACOUSTIC
 Let Her In,John Travolta,E,3:45,120,,,,,,,,JKL:J:JohnTravolta:LetHerIn,,4,FULL,Pop,,false,ACOUSTIC
 Big River,Johnny Cash,F,2:45,91,,,,,,,,JKL:J:JohnnyCash:BigRiver,,,,,,,
-Lookin' For Love,Johnny Lee,D,,120,,,,,,,,JKL:J:JohnnyLee:LookinForLove,,6,FULL,Country,,false,ACOUSTIC
+Lookin' For Love,Johnny Lee,D,3:20,128,8,RC,O55,,,,,JKL:J:JohnnyLee:LookinForLove,,6,FULL,Country,,false,ACOUSTIC
 Don't Forget (Welcome To Wrexham),Jon Hume,C,,,,,,,,,,JKL:J:JonHume:DontForget,,,,,,,
 Dirt On My Boots,Jon Pardi,C#m,3:10,90,4,,P55,,,,,JKL:J:JonPardi:DirtOnMyBoots,,7,FULL,Country,,false,ACOUSTIC
 Hey California,Jon Pardi,Em,3:40,130,8,RC,P55,,,,,JKL:J:JonPardi:HeyCalifornia,Hey   Cali,6,FULL,Country,,false,ELECTRIC
@@ -340,7 +343,6 @@ I'd Love You To Want Me,Lobo,G,3:45,78,4,BB,,,,Bb,,JKL:L:Lobo:IdLoveYouToWantMe-
 Me And You And A Dog Named Boo,Lobo,Bb,3:30,90,,,,,,,,JKL:L:Lobo:MeAndYouAndADogNamedBoo,,4,FULL,Folk,Soft Rock,false,ACOUSTIC
 Somewhere Only We Know,Lobo,F,3:45,102,4,BB,P55,,,E,,JKL:L:Lobo:SomewhereOnlyWeKnow,,,,,,,
 Somewhere Only We Know,Lobo,D,3:45,102,4,BB,P55,,,E,,JKL:L:Lobo:SomewhereOnlyWeKnow-d,,,,,,,
-Somewhere Only We Know,Lobo,E,3:45,102,4,BB,P55,,,E,,JKL:L:Lobo:SomewhereOnlyWeKnow-e,,,,,,,
 Brandy (You're A Fine Girl),Looking Glass,E,3:00,126,8,RC,P42,B044,,E,,JKL:L:LookingGlass:Brandy,Brandy,4,FULL,Pop Rock,,true,ELECTRIC
 Te Ni Nee Ni,Lou Ann Barton,E,,,,,,,,,,JKL:L:LouAnnBarton:TeNiNeeNi,,6,FULL,Blues,,false,ELECTRIC
 Dream A Little Dream Of Me,Louis Armstrong,G,1:10,133,,,,,,C,,JKL:L:LouisArmstrong:DreamALittleDream,,2,FULL,Jazz,Ballad,false,ELECTRIC
@@ -410,6 +412,8 @@ Don't Know Why,Norah Jones,Bb,3:06,88,4,RC,??,,,,,MNO:N:NorahJones:DontKnowWhy,D
 Use Ta Be My Girl,O'Jays,F,,,,,,,,,,MNO:O:O_Jays:UseTaBeMyGirl,,6,FULL,Soul,Motown,false,ELECTRIC
 Firewater,Old Crow Medicine Show,G],3:00,,,,,,,,,MNO:O:OldCrowMedicineShow:Firewater,,6,FULL,Country,Folk,false,ACOUSTIC
 All I Want,Olivia Rodrigo,G,,,,,,,,,,MNO:O:OliviaRodrigo:AllIWant,,5,FULL,Pop,,false,ACOUSTIC
+Dance With Me,Orleans,D,3:30,110,,,,,,,,MNO:O:Orleans:DanceWithMe,,,,,,,
+Love Takes Time,Orleans,D,3:30,127,,,,,,,,MNO:O:Orleans:LoveTakesTime,,,,,,,
 Carry On,Pat Green,D,,,,,,,,,,PQR:P:PatGreen:CarryOn,,5,FULL,Country,,false,ACOUSTIC
 Crazy,Pat Green,G,,,,,,,,,,PQR:P:PatGreen:Crazy,,4,FULL,Country,,false,ACOUSTIC
 Whiskey,Pat Green,D,4:00,167,8,,N35,,,,,PQR:P:PatGreen:Whiskey,,5,FULL,Country,,false,ACOUSTIC

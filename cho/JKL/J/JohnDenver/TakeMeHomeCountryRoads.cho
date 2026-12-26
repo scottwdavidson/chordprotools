@@ -3,8 +3,14 @@
 {key: G}
 {duration: 3:00}
 {tempo: 82}
+{meta: nord: P:55}
+{meta: countin: 4}
+{meta: backing: BB}
 
 {comment:***********************************************}
+{comment:**  meta: nord: P:55   }
+{comment:**  meta: countin: 4   }
+{comment:**  meta: backing: BB   }
 {comment:***********************************************}
 
 {start_of_part: Intro}

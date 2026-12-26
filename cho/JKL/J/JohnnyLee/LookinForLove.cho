@@ -1,15 +1,24 @@
 {title: Lookin' For Love}
 {artist: Johnny Lee}
 {key: D}
-{duration: }
-{tempo: 120}
+{duration: 3:20}
+{tempo: 128}
+{meta: nord: O55}
+{meta: countin: 8}
+{meta: backing: RC}
 
 {comment:***********************************************}
+{comment:**  meta: nord: O55   }
+{comment:**  meta: countin: 8   }
+{comment:**  meta: backing: RC   }
 {comment:***********************************************}
 
 {start_of_part: Intro}
-[Em][F#m][G][A]
-[Em][F#m][G][A]
+. | [Em] . . . | [F#m] . . . | 
+. | [G]  . . . | [A]   . . . | 
+
+. | [Em] . . . | [F#m] . . . | 
+. | [G]  . . . | [A]   . . . | 
 {end_of_part}
 
 
@@ -17,12 +26,12 @@
 [Gmaj7]     Well I spent a lifetime lookin' for [D]you
 [G] Single bars and good[D] time lovers were [A]never true
 [Gmaj7]     Playing a fools game, hopin' to[D] win
-[G] And tellin' those [D]sweet lies and [A]losin' again[A7]   [F#m]    [Em]I
+[G] And tellin' those [D]sweet lies and [A]losin' again[A7]   [F#m]    [Em]
 {end_of_verse}
 
 
 {start_of_chorus: Chorus}
-was [D]lookin' for love in all the wrong places
+I was [D]lookin' for love in all the wrong places
 [F#m]Lookin' for love in too many faces
 [G]Searchin' their eyes
 Lookin' for traces of [Em]what [F#m]I'm [G]dreaming of[A]
@@ -34,16 +43,14 @@ I'll bless the day I discover a[G]nother heart
 
 {start_of_verse: Verse 2}
 [Gmaj7]     And I was alone then, no love in[D] sight
-[G] And_I did everything[D] I could to get me [A]through the night
+[G] And_I did everything[D] I could to get me [A]through the night_[G]-[F#m]-[Em]
 [Gmaj7]     Don't know where it started or where it might[D] end
-[G] I turned to a [D]stranger [A]just like a friend[A7]
-[F#m][Em]
-[I]
+[G] I turned to a [D]stranger [A]just like a friend[A7]_[G]-[F#m]-[Em]
 {end_of_verse}
 
 
 {start_of_chorus: Chorus}
-was [D]lookin' for love in all the wrong places
+I was [D]lookin' for love in all the wrong places
 [F#m]Lookin' for love in too many faces
 [G]Searchin' their eyes
 Lookin' for traces of [Em]what [F#m]I'm [G]dreaming of[A]
@@ -78,4 +85,5 @@ Lookin' for traces_of [Em]what [F#m]I'm [G]dreaming of[A]
 [D]Now that I found a friend and a lover
 [F#m]   I'll bless the day I discover
 [G]You, oh [Em]you, [A]Lookin' for love[D][F#m]
+In All The Wrong Places [D]
 {end_of_part}}
