@@ -20,16 +20,18 @@
 {comment: roland -> C012 (Sweep)}
 
 {start_of_part: Intro}
-| [E] ... | [E] ... | [E] ... | [E] ... |
-| [E] ... | [E] ... | [E] ... | [E] ... |
+.| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+.| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
 {end_of_part}
 
-{start_of_verse}
+
+{start_of_verse: Verse 1}
 It was a [E]beautiful day, the sun beat down
 I had the [D]radio on, I was [E]drivin' [E](guitar lick)
 The [E]trees went by, me and Del was singin', Little [D]Runaway
 I was [E]flyin'... [E]
 {end_of_verse}
+
 
 {start_of_chorus}
 Yeah [D]runnin' [G]down a drea[E]m
@@ -39,12 +41,14 @@ Wo[D]rkin' on a [G]mystery[E]
 [A]Runnin' [G]down a [E]dream  [E](guitar lick) [E]... [E]...
 {end_of_chorus}
 
+
 {start_of_verse}
 I [E]felt so good, like anything was possible
 Hit [D]cruise control, and rubbed my [E]eyes [E](guitar lick)
 The [E]last three days, the rain was unstoppable
 It was [D]always cold, no sun[E]shine... [E]
 {end_of_verse}
+
 
 {start_of_chorus}
 Yeah I'm [D]runnin' [G]down a drea[E]m
@@ -54,10 +58,15 @@ Wo[D]rkin' on a [G]mystery[E]
 [A]Runnin' [G]down a [E]dream  [E](guitar lick) [E]... [E]...
 {end_of_chorus}
 
+
 {start_of_part: Bridge}
-Woo-[Cmaj7]oo (guitar lick) Woo-[D]oo (guitar lick)  Woo-[E]oo (guitar lick)
-Woo-[Cmaj7]oo (guitar lick) Woo-[D]oo (guitar lick)  Woo-
+   .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo                      (lick) Woo-hoo.       (lick) Woo-hoo            (lick)
+
+   .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo                      (lick) Woo-hoo.       (lick) Woo-hoo
 {end_of_part}
+
 
 {start_of_verse}
 [E]I rolled on. The sky grew dark.
@@ -65,6 +74,7 @@ I put the [D]pedal down to make some [E]time  [E](guitar lick)
 There's [E]something good, waitin' down this road
 I'm [D]pickin' up, whatever's [E]mine  [E]
 {end_of_verse}
+
 
 {start_of_chorus}
 Yeah I'm [D]runnin' [G]down a drea[E]m.
@@ -74,37 +84,65 @@ Wo[D]rkin' on a [G]mystery.[E]
 [A]Runnin' [G]down a [E]dream. [E](guitar lick) [E]... [E]...
 {end_of_chorus}
 
+
 {start_of_chorus}
 Yeah I'm [D]runnin' [G]down a drea[E]m
 That [E]never would [G]come to [A]me
 Wo[D]rkin' on a [G]mystery[E] 
 [E]Goin' where[G]ver it leads[A]
-[A]Runnin' [G]down a [E]dream  [E](guitar lick) [E]... [E](guitar lick) [E]... [E](guitar lick)
+[A]Runnin' [G]down a
+
+.| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+dream               (lick)                      (lick)                       (lick)
 {end_of_chorus}
 
+
 {start_of_part: Outro}
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] (guitar lick)  (Woo-) | [D] (oo) . . . | [D] (guitar lick)
-(Woo-) | [E] (oo) . . . | [E] (guitar lick) | [E] .  . . | [E] (guitar lick) |
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo!                       (lick) Woo-hoo!             (lick)
+ 
+     .| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo!             (lick)                       (lick)
 {end_of_part}
 
+
 {start_of_part: Guitar Solo}
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] . . (Woo-) | [D] (oo) . . . | [D] . . .
-(Woo-) | [E] (oo) . . . | [E] . . . | [E] .  . . | [E] . . . |
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo!                               Woo-hoo!
+     .| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo!
 
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] . . (Woo-) | [D] (oo) . . . | [D] . . .
-(Woo-) | [E] (oo) . . . | [E] . . . | [E] .  . . | [E] . . . |
 
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] . . (Woo-) | [D] (oo) . . . | [D] . . .
-(Woo-) | [E] (oo) . . . | [E] . . . | [E] .  . . | [E] . . . |
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo!                               Woo-hoo!
+     .| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo!
 
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] . . (Woo-) | [D] (oo) . . . | [D] . . .
-(Woo-) | [E] (oo) . . . | [E] . . . | [E] .  . . | [E] . . . |
 
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] . . (Woo-) | [D] (oo) . . . | [D] . . .
-(Woo-) | [E] (oo) . . . | [E] . . . | [E] .  . . | [E] . . . |
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo!                               Woo-hoo!
+     .| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo!
 
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] . . (Woo-) | [D] (oo) . . . | [D] . . .
-(Woo-) | [E] (oo) . . . | [E] . . . | [E] .  . . | [E] . . . |
 
-(Woo-) | [Cmaj7] (oo) . . . | [Cmaj7] . . (Woo-) | [D] (oo) . . . | [D] . . . (Woo-) | [E] (oo)
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo!                               Woo-hoo!
+     .| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo!
+
+
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo!                               Woo-hoo!
+     .| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo!
+
+
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  |
+Woo-hoo!                               Woo-hoo!
+     .| [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  | [E]  .  .  .  |
+Woo-hoo!
+
+
+     .| [Cmaj7]  .  .  .  | [Cmaj7]  .  .  .  | [D]  .  .  .  | [D]  .  .  .  | [E]
+Woo-hoo!                               Woo-hoo!
 {end_of_part}
