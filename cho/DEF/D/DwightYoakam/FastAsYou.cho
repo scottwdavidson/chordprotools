@@ -3,14 +3,19 @@
 {key: E}
 {duration: 4:10}
 {tempo: 126}
+{meta: nord: P34}
+{meta: roland: A058}
 {meta: countin: 8}
 {meta: backing: RC}
+{meta: ve: U08}
 
 {comment:***********************************************}
+{comment:**  meta: nord: P34   }
+{comment:**  meta: roland: A058   }
 {comment:**  meta: countin: 8   }
 {comment:**  meta: backing: RC   }
+{comment:**  meta: ve: U08   }
 {comment:***********************************************}
-
 
 {start_of_part: Intro - Main Riff - Guitar Only}
 | [E]  .  .  .  | [E]  .  .  .  |
