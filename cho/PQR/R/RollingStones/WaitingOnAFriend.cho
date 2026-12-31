@@ -3,12 +3,14 @@
 {key: C}
 {duration: 4:20}
 {tempo: 114}
-{meta: nord: P55}
+{meta: nord: O55}
+{meta: roland: B080}
 {meta: countin: 4}
 {meta: backing: RC}
 
 {comment:***********************************************}
-{comment:**  meta: nord: P55   }
+{comment:**  meta: nord: O55   }
+{comment:**  meta: roland: B080   }
 {comment:**  meta: countin: 4   }
 {comment:**  meta: backing: RC   }
 {comment:***********************************************}
@@ -25,24 +27,24 @@
 {start_of_verse: Verse}
 [Am]  Watching girls go pas[F]sing by,
 [G] it ain't the latest t[C]hing
-[G7]  I'm just standing in a door[C]way
-[G7]  I'm just try to make some s[C]ense
+[G]  I'm just standing in a door[C]way
+[G]  I'm just try to make some s[C]ense
 {end_of_verse}
 
 
 {start_of_verse: Verse}
 [Am]  Out of these girls are pas[F]sing by,
 [G] the tales they tell of [C]men
-[G7]  I'm not waiting on a la[C]dy
-[G7]  I'm just waiting on a fri[C]end
+[G]  I'm not waiting on a la[C]dy
+[G]  I'm just waiting on a fri[C]end
 {end_of_verse}
 
 {start_of_chorus: Chorus}
 [Am] (oooh)
 A smile relieves a heart[F] that grieves,
-[G7] remember what I sa[C]id
-[G7]  I'm not waiting on a la[C]dy
-[G7]  I'm just waiting on a fr[C]iend
+[G] remember what I sa[C]id
+[G]  I'm not waiting on a la[C]dy
+[G]  I'm just waiting on a fr[C]iend
 
 I'm[F] just waiting on a [C]friend
 [F] Just waiting on a [C]friend
@@ -64,9 +66,9 @@ I'm[F] just waiting on a [C]friend
 {start_of_verse: Verse}
 Oooh __ [Am]Don't need a whore
 I don't [F]need no booze
-[G7] Don't need a virgin [C]priest
-[G7]  But I need some one I can [C]cry to
-[G7]  I need someone to pro[C]tect
+[G] Don't need a virgin [C]priest
+[G]  But I need some one I can [C]cry to
+[G]  I need someone to pro[C]tect
 {end_of_verse}
 
 
@@ -74,8 +76,8 @@ I don't [F]need no booze
 Ooh, ma[Am]king love and 
 brea[F]king hearts,
 [G]it is a game for youth[C]  
-[G7]  But I'm not waiting on a la[C]dy
-[G7]  I'm just waiting on a fr[C]iend
+[G]  But I'm not waiting on a la[C]dy
+[G]  I'm just waiting on a fr[C]iend
 I'm[F] just waiting on a [C]friend
 [F] Just waiting on a [C]friend
 {end_of_chorus}
