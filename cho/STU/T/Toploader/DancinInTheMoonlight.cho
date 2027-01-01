@@ -1,6 +1,6 @@
 {title: Dancin' In The Moonlight}
 {artist: Toploader}
-{key: Cm}
+{key: Am}
 {duration: 3:30}
 {tempo: 119}
 {meta: nord: P54}
@@ -16,118 +16,116 @@
 {comment:***********************************************}
 
 {start_of_part: Intro (keys only)}
-. | [Fm9] . .      . | [Bb] . . . | 
-. | [Eb]  . [Bb/D] . | [Cm] . . . | 
+. | [Dm9] . .      . | [G/B] . . . | 
+. | [C]  . [G/B] . | [Am]   . . . | 
 
-. | [Fm9] . .      . | [Bb] . . . | 
-. | [Eb]  . [Bb/D] . | [Cm] . . . | 
+. | [Dm9] . .      . | [G/B] . . . | 
+. | [C]  . [G/B] . | [Am]   . . . | 
 {end_of_part}
 
 
 {start_of_verse: Verse 1}
-[Cm]We [Cm/Bb]get it 
-on[Fm]  most every night [Bb] when the 
-[Eb]moon is [Bb/D]big and [Cm]bright
-It's a superna[Fm7]tural delight[Bb]
-Everybody's dan[Eb]cin' i[Bb/D]n
-the mo[Cm]onlight
+[Am]We [Am/G]get it 
+on[Dm]  most every night [G] when the 
+[C]moon is [G/B]big and [Am]bright
+It's a superna[Dm7]tural delight[G]
+Everybody's dan[C]cin' i[G/B]n
+the mo[Am]onlight
 {end_of_verse}
 
 {start_of_part: Instrumental}
-. | [Fm9] . .      . | [Bb] . . . | 
-. | [Eb]  . [Bb/D] . | 
+. | [Dm9] . .      . | [G/B] . . . | 
+. | [C]  . [G/B] . | 
 {end_of_part}
 
 
 {start_of_verse: Verse 2}
-[Cm]  Everybody here
-[Fm]  is outta sight [Bb]they don't b[Eb]ark and [Bb/D]they don't bite[Cm]
-They ke[Cm/Bb]ep  things loos[Fm]e, they keep things light
-[Bb]  Everybody was dan[Eb]cin' in[Bb/D] the mo[Cm]onlight [Cm/Bb]
+[Am]  Everybody here
+[Dm]  is outta sight [G]they don't b[C]ark and [G/B]they don't bite[Am]
+They ke[Am/G]ep  things loos[Dm]e, they keep things light
+[G]  Everybody was dan[C]cin' in[G/B] the mo[Am]onlight [Am/G]
 {end_of_verse}
 
 
 {start_of_chorus: Chorus}
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb/D] and brig[Cm]ht
-It's such [Cm/Bb]a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' i[Bb/D]n the mo[Cm]onlight [Cm/Bb]
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G/B] and brig[Am]ht
+It's such [Am/G]a fine[Dm]  and natural sight
+[G]  Everybody's dan[C]cin' i[G/B]n the mo[Am]onlight [Am/G]
 {end_of_chorus}
 
 {start_of_part: Instrumental}
-. | [Fm9] . .      . | [Bb] . . . | 
-. | [Eb]  . [Bb/D] . | 
+. | [Dm9] . .      . | [G/B] . . . | 
+. | [C]  . [G/B] . | 
 {end_of_part}
 
 
 {start_of_verse: Verse 3}
-[Cm]  We like our fun[Fm]  and we never fight
-[Bb]  You can't dance and [Eb]stay uptight[Bb]
-It's a su[Cm]pernatural[Fm]  delight
-[Bb]  Everybody was dan[Eb]cin' in[Bb] the mo[Cm]onlight
+[Am] We like our fun[Dm]  and we never fight
+[G]  You can't dance and [C]stay uptight[G]
+It's a su[Am]pernatural[Dm]  delight
+[G]  Everybody was dan[C]cin' in[G/B]    the mo[Am]onlight
 {end_of_verse}
 
 
 {start_of_chorus: Chorus}
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb/D]  and rig[Cm]ht
-It's such a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' in[Bb]  the mo[Cm]onlight
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G]    and rig[Am]ht
+It's such a fine[Dm]  and natural sight
+[G]  Everybody's dan[C]cin' in[G]    the mo[Am]onlight
 {end_of_chorus}
 
 
 {start_of_part: Solo}
-. | [Fm] . .      . | [Bb] . .    . |
-. | [Eb] . [Bb/D] . | [Cm] . [Bb] . | 
+. | [Dm7] . .   - [Ab] | [G7] . .   . | 
+. | [C]   . [G/B] .    | [Am] . [G] . |
 
-. | [Fm] . .      . | [Bb] . .    . |
-. | [Eb] . [Bb/D] . | 
+. | [Dm7] . . . | [G] . . . | 
+. | [C] . [G/B] . | 
 {end_of_part}
 
-{start_of_verse: Verse 3}
-[Cm]We [Cm/Bb]get it 
-on[Fm]  most every night [Bb] when the 
-[Eb]moon is [Bb/D]big and [Cm]bright
-It's a superna[Fm7]tural delight[Bb]
-Everybody's dan[Eb]cin' i[Bb/D]n
-the mo[Cm]onlight
+
+{start_of_verse: Verse 4}
+[Am]We [Am/G]get it 
+on[Dm]  most every night [G] when the 
+[C]moon is [G/B]big and [Am]bright
+It's a superna[Dm7]tural delight[G]
+Everybody's dan[C]cin' i[G/B]n
+the mo[Am]onlight
 {end_of_verse}
 
 
 {start_of_chorus: Chorus}
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb/D]    and rig[Cm]ht
-It's such a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G]    and rig[Am]ht
+It's such a fine[Dm]  and natural sight
+[G]  Everybody's dan[C]cin' in[G]    the mo[Am]onlight
+
+{comment: only keys}
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G]    and rig[Am]ht
+It's such a fine[Dm]  and natural sight
+[G]  Everybody's dan[C]cin' in[G]    the mo[Am]onlight
 {end_of_chorus}
 
-{start_of_chorus: Chorus ( light instrumental )}
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb/D]    and rig[Cm]ht
-It's such a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
+{start_of_chorus: Chorus}
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G]    and rig[Am]ht
+It's such a fine[Dm]  and natural sight
+[G]  Everybody's dan[C]cin' in[G]    the mo[Am]onlight
+
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G]    and rig[Am]ht
+It's such a fine[Dm]  and natural sight
+[G]  Everybody's dan[C]cin' in[G]    the mo[Am]onlight
 {end_of_chorus}
 
-{start_of_chorus: Chorus (light instrumental)}
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb]    and rig[Cm]ht
-It's such a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
-{end_of_chorus}
+{start_of_chorus: Outro}
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G]    and rig[Am]ht
+It's such a fine[Dm]  and natural sight
+[G]  Everybody's dan[C]cin' in[G]    the mo[Am]onlight
 
-{start_of_chorus: Chorus (light instrumental)}
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb]    and rig[Cm]ht
-It's such a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
-{end_of_chorus}
-
-{start_of_chorus: Outro Chorus}
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb]    and rig[Cm]ht
-It's such a fine[Fm]  and natural sight
-[Bb]  Everybody's dan[Eb]cin' in[Bb]    the mo[Cm]onlight
-
-Dan[Fm]cin' in the moonlight[Bb]
-Everybody's fee[Eb]lin' warm[Bb]    and rig[Cm]ht
+Dan[Dm]cin' in the moonlight[G]
+Everybody's fee[C]lin' warm[G]    and rig[C]ht
 {end_of_chorus}

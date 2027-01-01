@@ -4,11 +4,15 @@
 {duration: 3:00}
 {tempo: 120}
 {time: F}
+{meta: nord: P11}
+{meta: roland: B023}
 {meta: countin: 4}
 {meta: backing: RC}
 {meta: performance: F}
 
 {comment:***********************************************}
+{comment:**  meta: nord: P11   }
+{comment:**  meta: roland: B023   }
 {comment:**  meta: countin: 4   }
 {comment:**  meta: backing: RC   }
 {comment:**  meta: performance: F   }
